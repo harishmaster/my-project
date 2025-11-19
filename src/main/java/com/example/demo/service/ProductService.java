@@ -38,6 +38,7 @@ public class ProductService {
     // 🟢 Update Product
     public Product updateProduct(Long id, Product updated) {
         System.out.println("changed by hari");
+        System.out.println("changed by harish");
         Product existing = productRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Product not found"));
         existing.setName(updated.getName());
